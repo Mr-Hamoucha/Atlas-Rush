@@ -15,3 +15,9 @@ Tap the left or right side to change lanes. Collect turquoise boosts to accelera
 The game saves progress locally and includes sound controls and pause. Use an up-to-date Android System WebView.
 
 By [Mr-Hamoucha](https://github.com/Mr-Hamoucha)
+
+## Design notes
+
+The road is drawn in strips that get wider toward the bottom of the screen. Cars use the same projection as the lane markings, so the player can judge the distance to oncoming traffic.
+
+[Report a problem](https://github.com/Mr-Hamoucha/Atlas-Rush/issues/new) · [More games by Hamza](https://github.com/Mr-Hamoucha/Mr-Hamoucha)
